@@ -206,7 +206,6 @@ class ComposeActivity : FragmentActivity() {
     private enum class LockState { AUTHENTICATING, LOCKED, UNLOCKED }
 }
 
-
 @androidx.compose.runtime.Composable
 private fun CreatorSplashScreen() {
     Box(
