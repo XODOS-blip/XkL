@@ -1,0 +1,22 @@
+# Android / Gradle
+.gradle/
+**/build/
+local.properties
+*.iml
+.idea/
+
+# Signing secrets
+**/signing.properties
+**/*.keystore
+**/*.jks
+!android/app/testkey.jks
+
+# Xcode
+DerivedData/
+*.xcuserstate
+xcuserdata/
+*.xcworkspace/xcuserdata/
+
+# OS
+.DS_Store
+Thumbs.db
